@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 5 - GitHub y Hosting Web | Mora Daniel César Octavio</title>
+    <style>
+        :root {
+            --primary: #0f4c81;
+            --primary-light: #e8f1fa;
+            --accent: #1d70b8;
+            --bg: #f3f6fa;
+            --card: #ffffff;
+            --text: #1e293b;
+            --muted: #475569;
+            --border: #cbd5e1;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+            padding: 32px 16px;
+        }
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            background: var(--card);
+            border-radius: 14px;
+            box-shadow: 0 10px 25px rgba(15, 76, 129, 0.08);
+            overflow: hidden;
+            border: 1px solid var(--border);
+        }
+        header {
+            background: linear-gradient(135deg, #0f4c81 0%, #1d70b8 100%);
+            color: #ffffff;
+            padding: 32px 36px;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.18);
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+        header h1 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            line-height: 1.25;
+            margin-bottom: 6px;
+        }
+        header p {
+            font-size: 0.98rem;
+            opacity: 0.92;
+        }
+        main {
+            padding: 32px 36px;
+        }
+        .student-card {
+            background-color: var(--primary-light);
+            border-left: 5px solid var(--primary);
+            border-radius: 8px;
+            padding: 20px 24px;
+            margin-bottom: 28px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 14px;
+        }
+        .student-item span {
+            display: block;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--primary);
+            font-weight: 700;
+        }
+        .student-item strong {
+            font-size: 1.05rem;
+            color: var(--text);
+        }
+        h2 {
+            color: var(--primary);
+            font-size: 1.35rem;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--primary-light);
+        }
+        p.intro {
+            color: var(--muted);
+            margin-bottom: 20px;
+            font-size: 1.02rem;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 16px;
+            margin-top: 16px;
+        }
+        .feature-box {
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 18px;
+            background: #fafcff;
+        }
+        .feature-box h3 {
+            color: var(--accent);
+            font-size: 1.02rem;
+            margin-bottom: 6px;
+        }
+        .feature-box p {
+            font-size: 0.92rem;
+            color: var(--muted);
+        }
+        footer {
+            background-color: #f8fafc;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            padding: 16px;
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="badge">CETis No. 58 &bull; Laboratorio de Cómputo</div>
+            <h1>Actividad 5: Publicación de Archivos y Páginas Web</h1>
+            <p>Práctica de almacenamiento en la nube mediante GitHub y alojamiento web gratuito</p>
+        </header>
+
+        <main>
+            <section class="student-card" aria-label="Datos del estudiante">
+                <div class="student-item">
+                    <span>Nombre del Estudiante</span>
+                    <strong>Mora Daniel César Octavio</strong>
+                </div>
+                <div class="student-item">
+                    <span>Grupo</span>
+                    <strong>3DM</strong>
+                </div>
+                <div class="student-item">
+                    <span>Especialidad</span>
+                    <strong>Programación</strong>
+                </div>
+            </section>
+
+            <section>
+                <h2>Importancia de GitHub en el Desarrollo de Software</h2>
+                <p class="intro">
+                    <strong>GitHub</strong> es una plataforma esencial para los programadores porque funciona como un repositorio en la nube basado en el sistema de control de versiones <strong>Git</strong>. Permite almacenar, administrar y compartir código fuente de forma segura, facilitando el desarrollo profesional tanto individual como en equipo.
+                </p>
+
+                <div class="features">
+                    <div class="feature-box">
+                        <h3>1. Control de Versiones</h3>
+                        <p>Registra el historial completo de cambios en cada archivo, permitiendo revisar modificaciones anteriores o restaurar versiones previas ante cualquier error.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h3>2. Respaldo en la Nube</h3>
+                        <p>Mantiene los proyectos disponibles desde cualquier computadora con acceso a Internet, evitando la pérdida de archivos por fallos locales.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h3>3. Trabajo Colaborativo</h3>
+                        <p>Permite que múltiples desarrolladores trabajen al mismo tiempo en un mismo proyecto mediante ramas (branches) sin sobrescribir el avance de otros.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h3>4. Publicación y Portafolio</h3>
+                        <p>Sirve como portafolio técnico y se conecta directamente con servicios de hosting gratuito como Netlify o GitHub Pages para publicar sitios web en Internet.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            CETis No. 58 &bull; Especialidad de Programación &bull; Grupo 3DM &bull; 2026
+        </footer>
+    </div>
+</body>
+</html>
